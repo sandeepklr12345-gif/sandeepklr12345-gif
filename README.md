@@ -55,6 +55,18 @@ Given a rejection letter and a health insurance policy, ClaimLens retrieves the 
 
 A wholesale team can track a customer order from sales challan to stock movement and review the inventory history afterward. The React and TypeScript interface sits on an Express API that enforces role permissions, with Prisma and PostgreSQL storing the records. The [screenshots](https://github.com/sandeepklr12345-gif/Mini-ERP-CRM-Operations-Portal/tree/main/docs/screenshots) show the workflow.
 
+### [NeuroDrive](https://github.com/sandeepklr12345-gif/drowsiness-detection) · Computer vision and audio processing
+
+A Streamlit prototype for exploring driver alertness through eye state, facial expressions, and voice recordings. Its three modules let a visitor inspect the visual and audio approaches separately.
+
+### [AI Pharma Complaint Management](https://github.com/sandeepklr12345-gif/AI-Pharma-Complaint-Management) · Document processing
+
+Turns complaint emails, PDFs, and pasted text into structured case records. Reviewers can see which product or batch details are missing and check potential duplicates before investigating a case.
+
+### [Student Portal](https://github.com/sandeepklr12345-gif/Student-Portal) · Java backend development
+
+A React interface for managing student records through a Spring Boot REST API. The backend validates incoming records, handles errors, and separates request handling from database access with Spring Data JPA and PostgreSQL.
+
 ---
 
 ## Tech Stack
