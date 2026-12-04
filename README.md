@@ -41,20 +41,19 @@ Beyond code, I've presented research at two international conferences, co-invent
 
 ---
 
-## Projects
+## Selected projects
 
-| Project | What it does | Tech |
-|---|---|---|
-| [AI-SCADA](https://github.com/sandeepklr12345-gif/ai_scada) | Forecasts power output of a 600 MW thermal unit 2, 10 and 30 minutes ahead, runs anomaly analysis on HAI data, and feeds a three-level decision engine. Data moves over MQTT replay into PostgreSQL and a React plant dashboard. | `Python` `FastAPI` `scikit-learn` `MQTT` `PostgreSQL` `React` `TypeScript` `three.js` |
-| [ClaimLens](https://github.com/sandeepklr12345-gif/claim_lens) | Explainable agent that audits health-insurance claim rejections: finds the matching policy clause, explains the verdict with Integrated Gradients attributions checked for faithfulness, and drafts an appeal. | `Python` `LangGraph` `MCP` `PyTorch` `Transformers` `Captum` `Ollama` `FastAPI` `Streamlit` `Docker` `GitHub Actions` |
-| [CauseTrace](https://github.com/sandeepklr12345-gif/cause-trace) | AI root cause analysis for pharma API manufacturing: reads an incident report, fills the investigation form, proposes evidence-linked causes (5 Whys, fishbone), flags missing evidence and drafts CAPA. A person confirms before anything is saved. | `Python` `FastAPI` `LangGraph` `Groq` `React` `Redux Toolkit` `PostgreSQL` `Docker Compose` |
-| [AI Pharma Complaint Management](https://github.com/sandeepklr12345-gif/AI-Pharma-Complaint-Management) | AI-assisted complaint intake from emails, PDFs or text: structured extraction, summaries, risk assessment, missing-detail checks and duplicate detection. | `Python` `FastAPI` `LangGraph` `Groq` `React` `Redux Toolkit` `SQLAlchemy` `PostgreSQL` `sentence-transformers` |
-| [AI Code Reviewer](https://github.com/sandeepklr12345-gif/AI-code-reviewer) | Reviews pasted code with Gemini and returns structured feedback (bugs, security, style, performance), each with a line number, severity and fix. | `Python` `FastAPI` `Gemini API` `Pydantic` `JavaScript` |
-| [Mini ERP + CRM Portal](https://github.com/sandeepklr12345-gif/Mini-ERP-CRM-Operations-Portal) | Customers, products, real-time inventory with stock alerts, and auto-numbered sales challans, behind four-role access control with JWT. | `React` `TypeScript` `Node.js` `Express` `Prisma` `PostgreSQL` `JWT` `Docker Compose` |
-| [Driver Drowsiness Detection](https://github.com/sandeepklr12345-gif/drowsiness-detection) | Real-time driver fatigue detection from facial features and eye state, with instant alerts. | `Python` `OpenCV` `Computer Vision` `Machine Learning` |
-| [Student Portal](https://github.com/sandeepklr12345-gif/Student-Portal) | Student management system with REST APIs, CRUD, validation and exception handling in a layered Controller, Service, Repository and Entity design. | `Java` `Spring Boot` `JPA` `PostgreSQL` `Maven` |
-| [Docker Mastery](https://github.com/sandeepklr12345-gif/docker-project) | A small FastAPI service containerised with single-stage and multi-stage builds, tested with pytest and built by GitHub Actions. | `Docker` `FastAPI` `pytest` `GitHub Actions` |
-| [Portfolio](https://github.com/sandeepklr12345-gif/Portfolio) | Personal site for my projects, research and skills: dark theme, responsive, animated. | `HTML` `CSS` `JavaScript` |
+### [AI-SCADA](https://github.com/sandeepklr12345-gif/ai_scada) · Power forecasting and plant simulation
+
+How much power will a thermal unit produce in the next 2, 10, or 30 minutes? AI-SCADA replays historical data from a 600 MW unit over MQTT and displays the forecasts in a React dashboard. A separate simulator lets an operator explore how control loops, alarms, and trips affect a virtual plant.
+
+### [ClaimLens](https://github.com/sandeepklr12345-gif/claim_lens) · Explainable AI for insurance claims
+
+Given a rejection letter and a health insurance policy, ClaimLens retrieves the relevant clause, highlights the words behind its assessment, and can abstain when the evidence is weak. Our team evaluated the explanations on 30 synthetic cases. The [results](https://github.com/sandeepklr12345-gif/claim_lens#results) show a modest improvement when the agent revises its explanation against the highlighted evidence.
+
+### [Mini ERP + CRM Operations Portal](https://github.com/sandeepklr12345-gif/Mini-ERP-CRM-Operations-Portal) · Full-stack inventory and sales
+
+A wholesale team can track a customer order from sales challan to stock movement and review the inventory history afterward. The React and TypeScript interface sits on an Express API that enforces role permissions, with Prisma and PostgreSQL storing the records. The [screenshots](https://github.com/sandeepklr12345-gif/Mini-ERP-CRM-Operations-Portal/tree/main/docs/screenshots) show the workflow.
 
 ---
 
