@@ -1,30 +1,40 @@
-<img src="metro/bengaluru.svg" width="100%" alt="Sandeep K · Software engineering and applied AI · Bengaluru, India. A metro train crosses the city at sunset." />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./metro/morning.svg">
+  <img src="./metro/bengaluru.svg" width="100%" alt="Sandeep K · Software Engineering and Applied AI · A metro crosses Bengaluru">
+</picture>
 
 [LinkedIn](https://www.linkedin.com/in/sandeep-k-s0155/) &nbsp; · &nbsp; [Email](mailto:Sandeepklr12345@gmail.com) &nbsp; · &nbsp; [LeetCode](https://leetcode.com/u/Sandeep_011/) &nbsp; · &nbsp; [All repositories](https://github.com/sandeepklr12345-gif?tab=repositories)
 
-I'm **Sandeep**, a final-year CSE (AI) student at DSATM in Bengaluru. At Samp Technologies, I built an Android app that turns a room scan into an editable floor plan. These days I'm working on a different scale, simulating a **600 MW power plant**.
+I'm **Sandeep K**, a final-year Computer Science (AI) student at DSATM in Bengaluru. At Samp Technologies, I built an Android app that turns a room scan into an editable floor plan. For my final-year project, I went from measuring rooms to simulating a power plant.
 
-I'm open to **internships and entry-level roles in software engineering and applied AI**.
+**Open to internships and entry-level roles in software engineering and applied AI.**
 
-## Four stops through my work
+<a href="https://github.com/sandeepklr12345-gif/ai_scada"><img src="./metro/power.svg" width="100%" alt="AI-SCADA · A simulated 600 MW thermal power plant. Open the repository."></a>
 
-<p align="center"><a href="https://github.com/sandeepklr12345-gif/ai_scada"><img src="metro/power.svg" width="25%" alt="Open AI-SCADA" /></a><a href="https://github.com/sandeepklr12345-gif/twiggy-genie"><img src="metro/food.svg" width="25%" alt="Open Twiggy Genie" /></a><a href="https://github.com/sandeepklr12345-gif/claim_lens"><img src="metro/policy.svg" width="25%" alt="Open ClaimLens" /></a><a href="https://github.com/sandeepklr12345-gif/Mini-ERP-CRM-Operations-Portal"><img src="metro/stock.svg" width="25%" alt="Open ERP + CRM" /></a></p>
+### What happens when a meter stops updating?
 
-**01 &nbsp; [AI-SCADA](https://github.com/sandeepklr12345-gif/ai_scada)** &nbsp; · &nbsp; Python, Rust, React  
-What should an operator see when a reading stops updating? In my [45-second simulator replay](https://github.com/sandeepklr12345-gif/ai_scada/blob/main/docs/media/demo.gif), a transformer meter goes stale and the dashboard flags it.
+A frozen number can look perfectly normal. I built **[AI-SCADA](https://github.com/sandeepklr12345-gif/ai_scada)** so you can see when a transformer reading goes stale and how the simulator responds. The [45-second demo](https://github.com/sandeepklr12345-gif/ai_scada/blob/main/docs/media/demo.gif) shows the warning and a locked control loop.
+
+The same dashboard lets you trace power through the grid. The plant runs entirely in simulation, and a separate workspace replays historical operating data.
+
+**Python · Rust · React · MQTT** &nbsp; / &nbsp; [Run locally](https://github.com/sandeepklr12345-gif/ai_scada#quick-start) · [Explore the grid](https://github.com/sandeepklr12345-gif/ai_scada/blob/main/docs/AI_SCADA_Project_Report.md#grid-demonstration)
+
+## Three more stops
+
+<p align="center"><a href="https://github.com/sandeepklr12345-gif/twiggy-genie"><img src="./metro/food.svg" width="33.33%" alt="Open Twiggy Genie"></a><a href="https://github.com/sandeepklr12345-gif/claim_lens"><img src="./metro/policy.svg" width="33.33%" alt="Open ClaimLens"></a><a href="https://github.com/sandeepklr12345-gif/Mini-ERP-CRM-Operations-Portal"><img src="./metro/stock.svg" width="33.33%" alt="Open ERP and CRM"></a></p>
 
 **02 &nbsp; [Twiggy Genie](https://github.com/sandeepklr12345-gif/twiggy-genie)** &nbsp; · &nbsp; FastAPI, LangGraph, MCP  
-“Something spicy under ₹300, vegetarian, no peanuts.” The chat assistant and MCP clients use the same rules to filter meals and ask for approval before a simulated order. [See the test cases](https://github.com/sandeepklr12345-gif/twiggy-genie/blob/main/EVALUATION.md).
+What if the cart changes after you approve it? Genie cancels that approval and asks again. Both the chat assistant and MCP clients follow the [same checkout rules](https://github.com/sandeepklr12345-gif/twiggy-genie/blob/main/ARCHITECTURE.md#why-confirmation-lives-in-code) for simulated orders.
 
 **03 &nbsp; [ClaimLens](https://github.com/sandeepklr12345-gif/claim_lens)** &nbsp; · &nbsp; Python, Integrated Gradients  
-Our team matched health insurance rejections to policy clauses and highlighted the words behind each decision. Across [30 synthetic cases](https://github.com/sandeepklr12345-gif/claim_lens#results), we explored when a better score still meant a worse explanation.
+Can a better score hide a worse explanation? In our review of synthetic insurance cases, the revision with the largest score gain cited an unrelated filing deadline. [Read the findings](https://github.com/sandeepklr12345-gif/claim_lens#results).
 
 **04 &nbsp; [ERP + CRM](https://github.com/sandeepklr12345-gif/Mini-ERP-CRM-Operations-Portal)** &nbsp; · &nbsp; React, Express, PostgreSQL  
-Follow a wholesale order from a sales challan to its stock movement. The API checks permissions, and the [inventory history](https://github.com/sandeepklr12345-gif/Mini-ERP-CRM-Operations-Portal/tree/main/docs/screenshots) gives staff a way to trace changes.
+What happens to stock when a dispatch is cancelled? The portal restores the units and keeps a record of the movement. [Follow an order](https://github.com/sandeepklr12345-gif/Mini-ERP-CRM-Operations-Portal/tree/main/docs/screenshots).
 
-## Beyond the code
+## Research and experience
 
-I co-invented a muscular dystrophy detection system. Our patent application was published in October 2025. I've also presented research at **AMISE 5.0** in Bengaluru and **ICCVBIC** in Lalitpur, Nepal.
+I co-invented a muscular dystrophy detection system. Our patent application was published in October 2025. I’ve also presented research at **AMISE 5.0** in Bengaluru and **ICCVBIC** in Lalitpur, Nepal.
 
 <details>
 <summary>More projects, education and training</summary>
@@ -37,4 +47,8 @@ I co-invented a muscular dystrophy detection system. Our patent application was 
 - **NCC cadet**
 
 </details>
+
+---
+
+**Working on developer tools, industrial software or applied AI?** [Get in touch](mailto:Sandeepklr12345@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/sandeep-k-s0155/)
 
