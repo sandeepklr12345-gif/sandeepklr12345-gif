@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="./metro/morning.svg">
-  <img src="./metro/bengaluru.svg" width="100%" alt="Sandeep K · Software Engineering and Applied AI · A metro crosses Bengaluru">
+  <source media="(prefers-color-scheme: light)" srcset="./metro/morning.svg?v=after-hours">
+  <img src="./metro/bengaluru.svg?v=after-hours" width="100%" alt="Sandeep K · Software Engineering and Applied AI · A metro crosses Bengaluru">
 </picture>
 
 [LinkedIn](https://www.linkedin.com/in/sandeep-k-s0155/) &nbsp; · &nbsp; [Email](mailto:Sandeepklr12345@gmail.com) &nbsp; · &nbsp; [LeetCode](https://leetcode.com/u/Sandeep_011/) &nbsp; · &nbsp; [All repositories](https://github.com/sandeepklr12345-gif?tab=repositories)
@@ -9,7 +9,7 @@ I'm **Sandeep K**, a final-year Computer Science (AI) student at DSATM in Bengal
 
 **Open to internships and entry-level roles in software engineering and applied AI.**
 
-<a href="https://github.com/sandeepklr12345-gif/ai_scada"><img src="./metro/power.svg" width="100%" alt="AI-SCADA · A simulated 600 MW thermal power plant. Open the repository."></a>
+<a href="https://github.com/sandeepklr12345-gif/ai_scada"><img src="./metro/power.svg?v=after-hours" width="100%" alt="AI-SCADA · A simulated 600 MW thermal power plant. Open the repository."></a>
 
 ### What happens when a meter stops updating?
 
@@ -21,7 +21,7 @@ The same dashboard lets you trace power through the grid. The plant runs entirel
 
 ## Three more stops
 
-<p align="center"><a href="https://github.com/sandeepklr12345-gif/twiggy-genie"><img src="./metro/food.svg" width="33.33%" alt="Open Twiggy Genie"></a><a href="https://github.com/sandeepklr12345-gif/claim_lens"><img src="./metro/policy.svg" width="33.33%" alt="Open ClaimLens"></a><a href="https://github.com/sandeepklr12345-gif/Mini-ERP-CRM-Operations-Portal"><img src="./metro/stock.svg" width="33.33%" alt="Open ERP and CRM"></a></p>
+<p align="center"><a href="https://github.com/sandeepklr12345-gif/twiggy-genie"><img src="./metro/food.svg?v=after-hours" width="33.33%" alt="Open Twiggy Genie"></a><a href="https://github.com/sandeepklr12345-gif/claim_lens"><img src="./metro/policy.svg?v=after-hours" width="33.33%" alt="Open ClaimLens"></a><a href="https://github.com/sandeepklr12345-gif/Mini-ERP-CRM-Operations-Portal"><img src="./metro/stock.svg?v=after-hours" width="33.33%" alt="Open ERP and CRM"></a></p>
 
 **02 &nbsp; [Twiggy Genie](https://github.com/sandeepklr12345-gif/twiggy-genie)** &nbsp; · &nbsp; FastAPI, LangGraph, MCP  
 What if the cart changes after you approve it? Genie cancels that approval and asks again. Both the chat assistant and MCP clients follow the [same checkout rules](https://github.com/sandeepklr12345-gif/twiggy-genie/blob/main/ARCHITECTURE.md#why-confirmation-lives-in-code) for simulated orders.
