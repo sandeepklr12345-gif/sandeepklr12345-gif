@@ -21,7 +21,7 @@ The same dashboard lets you trace power through the grid. The plant runs entirel
 
 ## Bengaluru After Hours · Five project stops
 
-<a href="https://raw.githubusercontent.com/sandeepklr12345-gif/sandeepklr12345-gif/76e740ecb2c509e2ee52c3b95317cf93536c78a1/metro/project-loop.svg"><img src="https://raw.githubusercontent.com/sandeepklr12345-gif/sandeepklr12345-gif/76e740ecb2c509e2ee52c3b95317cf93536c78a1/metro/project-loop.svg" width="100%" alt="Open the Bengaluru metro loop around Vidhana Soudha. Five stops link to Twiggy Genie, EntityLens, ClaimLens, ERP + CRM and NeuroDrive."></a>
+<a href="https://raw.githubusercontent.com/sandeepklr12345-gif/sandeepklr12345-gif/e81818c1cfd07d19dd909afc6ccb002d8cd332a3/metro/project-loop.svg"><img src="https://raw.githubusercontent.com/sandeepklr12345-gif/sandeepklr12345-gif/e81818c1cfd07d19dd909afc6ccb002d8cd332a3/metro/project-loop.svg" width="100%" alt="Open the curved metro route around Vidhana Soudha. 01 Twiggy Genie, 02 EntityLens, 03 ClaimLens, 04 ERP + CRM, 05 NeuroDrive."></a>
 
 **01 &nbsp; [Twiggy Genie](https://github.com/sandeepklr12345-gif/twiggy-genie)** &nbsp; · &nbsp; FastAPI, LangGraph, MCP  
 What if the cart changes after you approve it? Genie cancels that approval and asks again. Both the chat assistant and MCP clients follow the [same checkout rules](https://github.com/sandeepklr12345-gif/twiggy-genie/blob/main/ARCHITECTURE.md#why-confirmation-lives-in-code) for simulated orders.
