@@ -19,18 +19,24 @@ The same dashboard lets you trace power through the grid. The plant runs entirel
 
 **Python · Rust · React · MQTT** &nbsp; / &nbsp; [Run locally](https://github.com/sandeepklr12345-gif/ai_scada#quick-start) · [Explore the grid](https://github.com/sandeepklr12345-gif/ai_scada/blob/main/docs/AI_SCADA_Project_Report.md#grid-demonstration)
 
-## Three more stops
+## Bengaluru After Hours · Five project stops
 
-<p align="center"><a href="https://github.com/sandeepklr12345-gif/twiggy-genie"><img src="https://raw.githubusercontent.com/sandeepklr12345-gif/sandeepklr12345-gif/6a8cff0003449dcb4f70625d31f4b1db01aeacf2/metro/food.svg" width="33.33%" alt="Open Twiggy Genie"></a><a href="https://github.com/sandeepklr12345-gif/claim_lens"><img src="https://raw.githubusercontent.com/sandeepklr12345-gif/sandeepklr12345-gif/6a8cff0003449dcb4f70625d31f4b1db01aeacf2/metro/policy.svg" width="33.33%" alt="Open ClaimLens"></a><a href="https://github.com/sandeepklr12345-gif/Mini-ERP-CRM-Operations-Portal"><img src="https://raw.githubusercontent.com/sandeepklr12345-gif/sandeepklr12345-gif/6a8cff0003449dcb4f70625d31f4b1db01aeacf2/metro/stock.svg" width="33.33%" alt="Open ERP and CRM"></a></p>
+<a href="https://raw.githubusercontent.com/sandeepklr12345-gif/sandeepklr12345-gif/76e740ecb2c509e2ee52c3b95317cf93536c78a1/metro/project-loop.svg"><img src="https://raw.githubusercontent.com/sandeepklr12345-gif/sandeepklr12345-gif/76e740ecb2c509e2ee52c3b95317cf93536c78a1/metro/project-loop.svg" width="100%" alt="Open the Bengaluru metro loop around Vidhana Soudha. Five stops link to Twiggy Genie, EntityLens, ClaimLens, ERP + CRM and NeuroDrive."></a>
 
-**02 &nbsp; [Twiggy Genie](https://github.com/sandeepklr12345-gif/twiggy-genie)** &nbsp; · &nbsp; FastAPI, LangGraph, MCP  
+**01 &nbsp; [Twiggy Genie](https://github.com/sandeepklr12345-gif/twiggy-genie)** &nbsp; · &nbsp; FastAPI, LangGraph, MCP  
 What if the cart changes after you approve it? Genie cancels that approval and asks again. Both the chat assistant and MCP clients follow the [same checkout rules](https://github.com/sandeepklr12345-gif/twiggy-genie/blob/main/ARCHITECTURE.md#why-confirmation-lives-in-code) for simulated orders.
+
+**02 &nbsp; [EntityLens](https://github.com/sandeepklr12345-gif/EntityLens)** &nbsp; · &nbsp; TypeScript, React, Vite  
+Five fictional companies share one name. Which two are active in Telangana? [Compare the records](https://sandeepklr12345-gif.github.io/EntityLens/?q=Manthan+Logistcs+Pvt+Ltd&state=Telangana&status=Active&compare=U16488TG1997PTC100685%2CU98736TG2000PTC157129&view=compare&diff=1) to see how the search handles a misspelled name across 600 entries.
 
 **03 &nbsp; [ClaimLens](https://github.com/sandeepklr12345-gif/claim_lens)** &nbsp; · &nbsp; Python, Integrated Gradients  
 Can a better score hide a worse explanation? In our review of synthetic insurance cases, the revision with the largest score gain cited an unrelated filing deadline. [Read the findings](https://github.com/sandeepklr12345-gif/claim_lens#results).
 
 **04 &nbsp; [ERP + CRM](https://github.com/sandeepklr12345-gif/Mini-ERP-CRM-Operations-Portal)** &nbsp; · &nbsp; React, Express, PostgreSQL  
 What happens to stock when a dispatch is cancelled? The portal restores the units and keeps a record of the movement. [Follow an order](https://github.com/sandeepklr12345-gif/Mini-ERP-CRM-Operations-Portal/tree/main/docs/screenshots).
+
+**05 &nbsp; [NeuroDrive](https://github.com/sandeepklr12345-gif/drowsiness-detection)** &nbsp; · &nbsp; Python, OpenCV, dlib  
+Did the driver close their eyes, or did the camera lose track of their face? NeuroDrive resets the timer when tracking fails and requests an audible alert after 1.5 seconds of continuous eye closure.
 
 ## Research and experience
 
@@ -39,7 +45,6 @@ I co-invented a muscular dystrophy detection system. Our patent application was 
 <details>
 <summary>More projects, education and training</summary>
 
-- [NeuroDrive](https://github.com/sandeepklr12345-gif/drowsiness-detection) explores driver alertness using video and audio.
 - [Student Portal](https://github.com/sandeepklr12345-gif/Student-Portal) manages student records with Spring Boot and PostgreSQL.
 - [AI Pharma Complaint Management](https://github.com/sandeepklr12345-gif/AI-Pharma-Complaint-Management) extracts case details from emails and PDFs.
 - **B.E. in Computer Science and Engineering (AI)** · DSATM · 2023–2027 · CGPA 8.53
