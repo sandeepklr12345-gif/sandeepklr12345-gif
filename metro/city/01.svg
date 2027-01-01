@@ -3400,9 +3400,6 @@
 <use xlink:href="#b6" x="0" y="0"/>
 </g>
 <use xlink:href="#b6" x="513" y="271"/>
-<g transform="translate(465 291) scale(0.72)" >
-<use xlink:href="#b2" x="0" y="0"/>
-</g>
 <g transform="translate(416 303) scale(0.75)" >
 <use xlink:href="#b1" x="0" y="0"/>
 </g>
@@ -3781,6 +3778,9 @@
 </g>
 </g>
 </g>
+<g transform="translate(456 299) scale(0.95)" >
+<use xlink:href="#b2" x="0" y="0"/>
+</g>
 <use xlink:href="#t4" x="436.1" y="450.4"/>
 <use xlink:href="#t1" x="413.2" y="439.8"/>
 <use xlink:href="#t3" x="393.8" y="427.9"/>
@@ -4152,6 +4152,9 @@
 <g transform="translate(135 739) scale(0.88)" >
 <use xlink:href="#b7" x="0" y="0"/>
 </g>
+<g transform="translate(413 746) scale(0.91)" >
+<use xlink:href="#b4" x="0" y="0"/>
+</g>
 <use xlink:href="#b4" x="237" y="759"/>
 <use xlink:href="#b6" x="374" y="763"/>
 <use xlink:href="#b9" x="480" y="769"/>
@@ -4163,9 +4166,6 @@
 <use xlink:href="#b2" x="0" y="0"/>
 </g>
 <use xlink:href="#b11" x="332" y="784"/>
-<g transform="translate(412 798) scale(0.89)" >
-<use xlink:href="#b3" x="0" y="0"/>
-</g>
 <g transform="translate(365.2 780.4) scale(1.65)" >
 <use xlink:href="#t3" x="0" y="0"/>
 </g>
